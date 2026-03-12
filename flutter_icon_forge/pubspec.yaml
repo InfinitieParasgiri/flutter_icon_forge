@@ -1,0 +1,20 @@
+name: flutter_icon_forge
+description: A Dart CLI tool to automatically generate and set app icons for Android, iOS, macOS, and Web from a single source image.
+version: 1.0.0
+homepage: https://github.com/yourusername/flutter_icon_forge
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  image: ^4.1.7
+  yaml: ^3.1.2
+  path: ^1.9.0
+  args: ^2.4.2
+
+dev_dependencies:
+  test: ^1.24.0
+  lints: ^3.0.0
+
+executables:
+  flutter_icon_forge: generate

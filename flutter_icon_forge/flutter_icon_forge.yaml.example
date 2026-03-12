@@ -1,0 +1,25 @@
+# flutter_icon_forge.yaml
+# Place this file in the root of your Flutter project
+
+# Path to your source icon image (recommended: 1024x1024 PNG with transparency)
+image: assets/icon.png
+
+# Platforms to generate icons for (set to false to skip)
+android: true
+ios: true
+macos: true
+web: true
+
+# iOS icons cannot have alpha/transparency.
+# If your icon has transparency, it will be composited onto this background color.
+remove_alpha_ios: true
+background_color: "#ffffff"
+
+# Optional: Override default output paths
+# android_output: android/app/src/main/res
+# ios_output: ios/Runner/Assets.xcassets/AppIcon.appiconset
+# macos_output: macos/Runner/Assets.xcassets/AppIcon.appiconset
+# web_output: web
+
+# Show detailed output for each file generated
+verbose: false
